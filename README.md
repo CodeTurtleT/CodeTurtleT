@@ -19,6 +19,12 @@ For my **bachelor's thesis at Fraunhofer IOF** (FSU Jena) I designed, built and 
 
 I like turning physics into working hardware: optical design and simulation, rapid prototyping, and Python for analysis and instrument control.
 
+## Experience
+
+- **Munich Quantum Instruments** · working student, photonics team (since Oct 2026): assembly and optimisation of photonic quantum hardware
+- **Fraunhofer IOF, Jena** · bachelor thesis on laser divergence control for optical ground stations (2026) and student assistant for SLA 3D printing of optical components (2025–2026)
+- **FSU Jena** · teaching assistant in the introductory physics lab course (2025)
+
 ## Tech stack
 
 | | |
@@ -33,14 +39,28 @@ I like turning physics into working hardware: optical design and simulation, rap
 
 ### 🔬 Research & lab work
 
-| Project | What it is |
-|---|---|
-| [**interactive-optics-simulation-bachelorthesis**](https://github.com/CodeTurtleT/interactive-optics-simulation-bachelorthesis) | Interactive Python tool for variable divergence adjustment in optomechanical systems (bachelor's thesis, Fraunhofer IOF) |
-| [**lasercom-divergence-control**](https://github.com/CodeTurtleT/lasercom-divergence-control) | Divergence control for free-space laser communication |
-| [**advanced-lab-moessbauer-spectroscopy**](https://github.com/CodeTurtleT/advanced-lab-moessbauer-spectroscopy) | ⁵⁷Fe Mössbauer analysis: velocity calibration and multi-phase hyperfine fits (Nuclear NEXUS) |
-| [**advanced-lab-raman-spectroscopy**](https://github.com/CodeTurtleT/advanced-lab-raman-spectroscopy) | Raman spectra of CVD-grown carbon nanotubes, SiO₂ and graphite |
-| [**advanced-lab-gas-laser**](https://github.com/CodeTurtleT/advanced-lab-gas-laser) | Data analysis for the He-Ne gas laser experiment |
-| [**seminar-fourier-spectroscopy**](https://github.com/CodeTurtleT/seminar-fourier-spectroscopy) | Optical Fourier-transform spectroscopy: Na D doublet, resolution limit, apodisation |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[🛰️ Bachelor thesis: variable beam divergence](https://github.com/CodeTurtleT/bachelor-thesis-beam-divergence)**
+Fraunhofer IOF · grade 1.7, defence 1.3
+
+A piezo-driven module that tunes the divergence of a ground-station laser by a factor of 13 (83.5–1120.5 µrad), from requirements and an interactive optics simulation to the prototype at the telescope.
+`Python` `Optiland` `Zemax` `M² diagnostics` `CAD`
+
+</td>
+<td width="50%" valign="top">
+
+**[🧪 Advanced physics lab, FSU Jena](https://github.com/CodeTurtleT/advanced-physics-lab-jena)**
+Final grade 1.3 in both lab modules
+
+Six experiments and a seminar: holography, RHEED, vacuum & thin films, HeNe laser, Raman and Mössbauer spectroscopy, and Fourier-transform spectroscopy. Each explained for non-specialists, with the Python analysis.
+`curve_fit` `spectral fitting` `baseline correction` `NEXUS`
+
+</td>
+</tr>
+</table>
 
 ### 🏆 Hackathons
 
@@ -53,7 +73,7 @@ AI-based laser-speckle sensor that classifies materials. Built as a working prot
 </details>
 
 <details>
-<summary><b>Quantum hacking & QKD</b>: Quantum Hackathon, Fraunhofer IOF (2026)</summary>
+<summary><b>Quantum hacking & QKD</b>: Quantum Hackathon, Fraunhofer IOF (Jul 2026)</summary>
 
 Worked on live QKD setups, carried out photon-number-splitting attacks and evaluated SPAD timestamp data to determine the quantum bit error rate.
 </details>
@@ -89,11 +109,15 @@ EEG-based decision-support prototype using P300 signal processing and artefact r
 🔗 [Repository](https://github.com/CodeTurtleT/eeg-hackXplore)
 </details>
 
+### 🚀 Coming up
+
+- 🇩🇪 **SEMICON Europa × TUM Venture Labs Hackathon**, Messe München (Nov 2026): three-day venture-building hackathon at Europe's semiconductor fair; challenge track *quantum-ready semiconductor technologies*
+- ⚛️ **PushQuantum Hackathon & Conference**, Munich (Nov 2026): quantum technology hackathon of TUM's student initiative for quantum technologies
+
 ## Schools & programmes
 
 - 🇫🇷 **PLAS@PAR Summer School**, Sorbonne Université & University of Pisa, Roscoff (Aug 2026): plasma physics, laser–matter interaction, spectroscopic diagnostics
 - 🇪🇸 **MINDLAB Research Summer School**, ICFO Barcelona (Jul 2026): neurophotonics, optical-tweezers microrheology
-- 🇩🇪 **SEMICON Europa × TUM Venture Labs Hackathon**, Munich (Nov 2026): quantum-ready semiconductor technologies
 - ⚛️ **PushQuantum**, TUM student initiative for quantum technologies (member since 2026)
 
 ## GitHub stats
@@ -107,6 +131,7 @@ EEG-based decision-support prototype using P300 signal processing and artefact r
 currently:
   studying: Quantum sensing, photonics, superconducting qubits (TUM)
   working_on: Photonic quantum hardware (Munich Quantum Instruments)
+  next: SEMICON Europa hackathon · PushQuantum hackathon (Nov 2026)
 learning:
   - Machine learning for physics
   - Quantum computing
