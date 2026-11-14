@@ -21,7 +21,7 @@ I like turning physics into working hardware: optical design and simulation, rap
 
 ## Experience
 
-- **Munich Quantum Instruments** · working student, photonics team (since Oct 2026): assembly and optimisation of photonic quantum hardware
+- **Munich Quantum Instruments** · working student, photonics team (since Oct 2026): cryostat operation and cryogenic testing, vacuum feedthroughs, and a 3D-printed pull-test rig with Python data acquisition
 - **Fraunhofer IOF, Jena** · bachelor thesis on laser divergence control for optical ground stations (2026) and student assistant for SLA 3D printing of optical components (2025–2026)
 - **FSU Jena** · teaching assistant in the introductory physics lab course (2025)
 
@@ -43,8 +43,8 @@ I like turning physics into working hardware: optical design and simulation, rap
 <tr>
 <td width="50%" valign="top">
 
-**[🛰️ Bachelor thesis: variable beam divergence](https://github.com/CodeTurtleT/bachelor-thesis-beam-divergence)**
-Fraunhofer IOF · grade 1.7, defence 1.3
+**[🛰️ Bachelor thesis: variable beam divergence](https://github.com/CodeTurtleT/lasercom-divergence-control)**
+Fraunhofer IOF · grade 1.5
 
 A piezo-driven module that tunes the divergence of a ground-station laser by a factor of 13 (83.5–1120.5 µrad), from requirements and an interactive optics simulation to the prototype at the telescope.
 `Python` `Optiland` `Zemax` `M² diagnostics` `CAD`
@@ -63,6 +63,12 @@ Six experiments and a seminar: holography, RHEED, vacuum & thin films, HeNe lase
 </table>
 
 ### 🏆 Hackathons
+
+<details>
+<summary><b>Post-quantum migration on embedded hardware</b>: SEMICON Europa × TUM Venture Labs Hackathon, Infineon challenge (Nov 2026)</summary>
+
+Track *Quantum-Ready Semiconductor Technologies*: benchmarked elliptic-curve vs. post-quantum cryptography (ML-DSA-87, ML-KEM-1024) for SPDM device authentication on an Infineon PSoC Control C3M6. Measured the migration cost on silicon: ~13× larger certificates, ~11× more handshake traffic, +26 % start-up time. Expert interviews on the trade-fair floor and a jury pitch.
+</details>
 
 <details>
 <summary><b>Laser-Eye</b>: 🥇 1st place, Makerthon LASER.region.AACHEN (May 2026)</summary>
@@ -111,7 +117,6 @@ EEG-based decision-support prototype using P300 signal processing and artefact r
 
 ### 🚀 Coming up
 
-- 🇩🇪 **SEMICON Europa × TUM Venture Labs Hackathon**, Messe München (Nov 2026): three-day venture-building hackathon at Europe's semiconductor fair; challenge track *quantum-ready semiconductor technologies*
 - ⚛️ **PushQuantum Hackathon & Conference**, Munich (Nov 2026): quantum technology hackathon of TUM's student initiative for quantum technologies
 
 ## Schools & programmes
@@ -131,7 +136,7 @@ EEG-based decision-support prototype using P300 signal processing and artefact r
 currently:
   studying: Quantum sensing, photonics, superconducting qubits (TUM)
   working_on: Photonic quantum hardware (Munich Quantum Instruments)
-  next: SEMICON Europa hackathon · PushQuantum hackathon (Nov 2026)
+  next: PushQuantum hackathon (Nov 2026)
 learning:
   - Machine learning for physics
   - Quantum computing
