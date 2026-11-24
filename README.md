@@ -93,7 +93,7 @@ Grover's search, the quantum Fourier transform and entanglement structure simula
 </details>
 
 <details>
-<summary><b>Autocomply</b>: prize-winning team, Hack-Nation Heilbronn (Jun 2026)</summary>
+<summary><b>Autocomply</b>: top-3 prize-winning team, Hack-Nation Heilbronn (Jun 2026)</summary>
 
 RegTech platform for vehicle homologation: LLM-based parsing of regulations combined with a deterministic compliance-check engine.
 **Stack:** Python · LLMs · rule engine
