@@ -110,7 +110,7 @@ Grover's search, the quantum Fourier transform and entanglement structure simula
 </details>
 
 <p align="center">
-  <img src="pixel/schools.svg" width="100%" alt="Schools, conferences and up next: IQM Quantum Error Correction School, online (Dec 2026, up next); FQST conference by PushQuantum, TUM Garching, with a keynote by Prof. I. Cirac (Nov 2026); electronica and SEMICON Europa, Messe Munich (Nov 2026); PLAS@PAR Summer School, Roscoff (Aug 2026); MINDLAB Research Summer School, ICFO Barcelona (Jul 2026)."/>
+  <img src="pixel/schools.svg" width="100%" alt="Schools, conferences and up next: QVLS Winter School on ion-trap quantum technologies, Hannover (Feb 2027, up next); ESA Academy Ladybird Guide to Spacecraft Communications, ESA ESEC Belgium, one of 30 selected students (Feb 2027, up next); AECO Hackathon at BAU 2027, TUM Venture Labs Munich, one of 100 participants from 350+ applicants (Jan 2027, up next); IQM Quantum Error Correction School, online, with certificate (Dec 2026); FQST conference by PushQuantum, TUM Garching, with a keynote by Prof. I. Cirac (Nov 2026); electronica and SEMICON Europa, Messe Munich (Nov 2026); PLAS@PAR Summer School, Roscoff (Aug 2026); MINDLAB Research Summer School, ICFO Barcelona (Jul 2026)."/>
 </p>
 
 <p align="center">
@@ -141,7 +141,7 @@ Grover's search, the quantum Fourier transform and entanglement structure simula
 currently:
   studying: quantum sensing, photonics, superconducting qubits (TUM)
   working_on: single-photon detectors & photonic quantum hardware (MQI)
-  next: IQM Quantum Error Correction School (Dec 2026)
+  next: AECO Hackathon @ BAU (Jan 2027), ESA Academy Ladybird and QVLS Winter School (Feb 2027)
 open_to:
   - research internships in photonics & quantum hardware (from April 2027)
   - hackathons and collaborations
